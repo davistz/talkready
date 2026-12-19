@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env.local
+.env
+# Fotos de pessoas reais não vão para o git (autorização de imagem / LGPD)
+avatares/*.jpg
+avatares/*.jpeg
+avatares/*.png
+avatares/*.webp
