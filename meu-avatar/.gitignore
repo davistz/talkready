@@ -9,3 +9,6 @@ avatares/*.jpg
 avatares/*.jpeg
 avatares/*.png
 avatares/*.webp
+# Exceção: rostos fictícios gerados por IA (não são pessoas reais)
+!avatares/bia.jpg
+!avatares/renan.jpg

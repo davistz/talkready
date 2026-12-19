@@ -26,7 +26,7 @@ Uma chamada de vídeo com uma IA: você fala, ela escuta, pensa e responde em v�
    Preencha `LIVEKIT_URL`, `LIVEKIT_API_KEY` e `LIVEKIT_API_SECRET` com os dados do projeto no LiveKit Cloud (Settings → API Keys).
    > Alternativa do briefing: `lk agent init meu-avatar --template agent-starter-python`, `uv add "livekit-agents[lemonslice]~=1.8"` e trocar o `agent.py` gerado por este.
 4. No `.env.local`, adicione `LEMONSLICE_API_KEY` e `PERSONA` (veja `.env.example`).
-5. Coloque `avatares/bia.jpg` e `avatares/renan.jpg` e confira: `uv run python checar_foto.py`.
+5. As fotos `avatares/bia.jpg` e `avatares/renan.jpg` já vêm prontas (rostos fictícios). Se trocar, confira com `uv run python checar_foto.py`.
 6. Rode `lk agent dev` (ou `uv run python agent.py dev`), abra o link do **Agent Console** e clique em **Start a session**.
 
 Trocar de agente:
@@ -42,7 +42,7 @@ meu-avatar/
   .env.local        # LIVEKIT_*, LEMONSLICE_API_KEY, PERSONA (não vai pro git)
   .env.example
   CLAUDE.md         # contexto para o Claude Code
-  avatares/         # bia.jpg, renan.jpg (não vão pro git)
+  avatares/         # bia.jpg, renan.jpg (rostos fictícios gerados por IA)
   tests/            # uv run pytest (offline)
 ```
 
